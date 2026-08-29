@@ -1,0 +1,40 @@
+{
+    "name": "editor42/editor42",
+    "description": "Editor42, a free web-based WYSIWYG HTML editor under the MIT license: an auditable fork of TinyMCE 6.8.6 with the same API.",
+    "type": "component",
+    "license": "MIT",
+    "homepage": "https://editor42.com",
+    "keywords": ["wysiwyg", "editor42", "tinymce", "richtext", "javascript", "html", "text", "rich editor", "rich text editor", "rte", "rich text", "contenteditable", "editing"],
+    "authors": [
+        {
+            "name": "Editor42 contributors",
+            "homepage": "https://editor42.com"
+        }
+    ],
+    "support": {
+        "docs": "https://editor42.com/docs/install/composer",
+        "issues": "https://github.com/editor42com/editor42/issues",
+        "source": "https://github.com/editor42com/editor42",
+        "security": "https://editor42.com/docs/security",
+        "email": "hello@editor42.com"
+    },
+    "extra": {
+        "component": {
+            "scripts": [
+                "editor42.js",
+                "plugins/*/plugin.js",
+                "themes/*/theme.js",
+                "models/*/model.js",
+                "icons/*/icons.js"
+            ],
+            "files": [
+                "editor42.min.js",
+                "plugins/*/plugin.min.js",
+                "themes/*/theme.min.js",
+                "models/*/model.min.js",
+                "skins/**",
+                "icons/*/icons.min.js"
+            ]
+        }
+    }
+}
