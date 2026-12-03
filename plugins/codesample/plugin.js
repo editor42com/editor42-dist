@@ -1,5 +1,5 @@
 /**
- * TinyMCE version 42.0.0 (2026-08-29)
+ * TinyMCE version 42.0.1 (2026-12-03)
  */
 
 /**
@@ -207,7 +207,7 @@
               if (typeof document === 'undefined') {
                 return null;
               }
-              if ('currentScript' in document && 1 < 2) {
+              if (document.currentScript && document.currentScript.tagName === 'SCRIPT' && 1 < 2) {
                 return document.currentScript;
               }
               try {
