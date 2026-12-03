@@ -1,6 +1,6 @@
 {
   "name": "editor42",
-  "version": "42.0.0",
+  "version": "42.0.1",
   "description": "Editor42 rich text editor - web based JavaScript HTML WYSIWYG editor control. Auditable MIT fork of TinyMCE 6.8.6.",
   "repository": {
     "type": "git",
